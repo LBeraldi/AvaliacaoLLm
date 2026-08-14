@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "llm_system_prompt",
+  "title": "Universal Prompt for Rigor and Efficiency (Prompt Universal de Rigor e Eficiência)",
+  "creator": {
+    "name": "Renato Lustosa Sobrinho",
+    "affiliation": "PGAC/UEMS"
+  },
+  "version": "v1.0.0",
+  "publication_date": "2026-08-10",
+  "identifiers": {
+    "version_doi": "10.5281/zenodo.21876589",
+    "version_doi_url": "https://doi.org/10.5281/zenodo.21876589",
+    "concept_doi": "10.5281/zenodo.21876588",
+    "concept_doi_url": "https://doi.org/10.5281/zenodo.21876588",
+    "zenodo_record_id": 21876589,
+    "zenodo_record_url": "https://zenodo.org/records/21876589"
+  },
+  "canonical_artifact": {
+    "language": "pt",
+    "filename": "PROMPT.md",
+    "sha256": "9378b68ba2cf4b83cc4e92c41dffe7d3795171bc35c77a1b6b0f39cf008e97a8",
+    "raw_url": "https://raw.githubusercontent.com/renatolustosa-uems/prompt-universal-rigor-eficiencia/v1.0.0/PROMPT.md"
+  },
+  "source_control": {
+    "repository": "https://github.com/renatolustosa-uems/prompt-universal-rigor-eficiencia",
+    "tag": "v1.0.0",
+    "commit": "364b4b40693195eeb102c26ce8ffc9c22542d710",
+    "tree_url": "https://github.com/renatolustosa-uems/prompt-universal-rigor-eficiencia/tree/v1.0.0"
+  },
+  "zenodo_archive": {
+    "filename": "renatolustosa-uems/prompt-universal-rigor-eficiencia-v1.0.0.zip",
+    "size_bytes": 12365,
+    "checksum": {
+      "algorithm": "md5",
+      "value": "451b67248ecbf6412de551ffa47623e8"
+    }
+  },
+  "license": {
+    "spdx_id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "local_notice": "LICENSES/PROMPT-CC-BY-4.0.md"
+  },
+  "local_use_policy": {
+    "expected_treatment_path": "prompts/universal-v1.0.0.md",
+    "canonical_only_if_sha256_matches": "9378b68ba2cf4b83cc4e92c41dffe7d3795171bc35c77a1b6b0f39cf008e97a8",
+    "mismatch_action": "Identify the local file as an adaptation, record its own version and SHA-256, indicate changes, and do not attribute its measured effect directly to the canonical version DOI."
+  },
+  "verification": {
+    "verified_on": "2026-08-13",
+    "metadata_sources": [
+      "https://zenodo.org/api/records/21876589",
+      "https://api.github.com/repos/renatolustosa-uems/prompt-universal-rigor-eficiencia/git/ref/tags/v1.0.0"
+    ],
+    "note": "The SHA-256 identifies PROMPT.md from the Git tag linked by the Zenodo record. The MD5 identifies the ZIP archive listed by Zenodo."
+  }
+}
+

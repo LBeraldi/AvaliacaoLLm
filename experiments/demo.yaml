@@ -1,0 +1,47 @@
+schema_version: 1
+experiment_id: demo_local
+title: Demonstração local sem API
+dataset: ../data/development.jsonl
+
+conditions:
+  - name: baseline
+    prompt: ../prompts/baseline.md
+    description: Instrução mínima de controle.
+  - name: universal_v1
+    prompt: ../prompts/universal-v1.0.0.md
+    description: Artefato canônico publicado no Zenodo, versão 1.0.0.
+
+models:
+  - id: mockllm/model
+    label: Inspect MockLLM
+
+runtime:
+  epochs: 2
+  limit: 3
+  temperature: 0.0
+  max_tokens: 120
+  seed: 2026
+  timeout_seconds: 30
+  max_retries: 0
+  task_retry_attempts: 0
+  max_connections: 2
+  time_limit_seconds: 60
+
+grader:
+  enabled: false
+
+analysis:
+  baseline: baseline
+  candidate: universal_v1
+  scorer: rigor_rules
+  bootstrap_samples: 1000
+  seed: 2026
+
+study:
+  phase: diagnostic
+  synthetic: true
+  notes: Exercita o software; não mede qualidade de um modelo real.
+
+output_root: ../runs
+randomize_condition_order: true
+randomization_seed: 2026

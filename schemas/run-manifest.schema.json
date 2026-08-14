@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AvaliacaoLLM run manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "status",
+    "started_at_utc",
+    "preparation",
+    "configuration",
+    "environment",
+    "logs"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "run_id": { "type": "string", "minLength": 1 },
+    "status": {
+      "enum": ["running", "success", "completed_with_errors", "failed"]
+    },
+    "started_at_utc": { "type": "string", "format": "date-time" },
+    "completed_at_utc": { "type": "string", "format": "date-time" },
+    "preparation": {
+      "type": "object",
+      "required": ["config_sha256", "dataset", "prompts", "models", "estimated_calls"],
+      "properties": {
+        "config_sha256": { "$ref": "#/$defs/sha256" },
+        "dataset": {
+          "type": "object",
+          "required": ["path", "sha256", "bytes", "cases", "effective_cases"],
+          "properties": {
+            "path": { "type": "string" },
+            "sha256": { "$ref": "#/$defs/sha256" },
+            "bytes": { "type": "integer", "minimum": 0 },
+            "cases": { "type": "integer", "minimum": 1 },
+            "effective_cases": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "prompts": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["condition", "path", "sha256", "bytes"],
+            "properties": {
+              "condition": { "type": "string" },
+              "path": { "type": "string" },
+              "sha256": { "$ref": "#/$defs/sha256" },
+              "bytes": { "type": "integer", "minimum": 0 },
+              "canonical_zenodo_artifact": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "configuration": { "type": "object" },
+    "execution_plan": { "type": "object" },
+    "environment": { "type": "object" },
+    "logs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["location", "status", "condition", "requested_model"],
+        "properties": {
+          "location": { "type": "string" },
+          "sha256": { "anyOf": [{ "$ref": "#/$defs/sha256" }, { "type": "null" }] },
+          "status": { "type": "string" },
+          "condition": { "type": "string" },
+          "requested_model": { "type": "string" },
+          "resolved_model": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "artifacts": { "type": "object" },
+    "error": { "type": "object" }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

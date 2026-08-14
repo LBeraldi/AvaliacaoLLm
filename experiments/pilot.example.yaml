@@ -1,0 +1,50 @@
+schema_version: 1
+experiment_id: pilot_multimodel
+title: Piloto multiprovedor do Prompt Universal v1.0.0
+dataset: ../data/development.jsonl
+
+conditions:
+  - name: baseline
+    prompt: ../prompts/baseline.md
+  - name: universal_v1
+    prompt: ../prompts/universal-v1.0.0.md
+
+# Substitua cada placeholder por um snapshot disponível na sua conta.
+# É válido manter apenas um modelo; para alegações multiprovedor, use famílias independentes.
+models:
+  - id: openai/REPLACE_WITH_SNAPSHOT
+  - id: anthropic/REPLACE_WITH_SNAPSHOT
+  - id: google/REPLACE_WITH_SNAPSHOT
+
+runtime:
+  epochs: 3
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 800
+  seed: null
+  timeout_seconds: 120
+  max_retries: 2
+  task_retry_attempts: 0
+  max_connections: 3
+  time_limit_seconds: 180
+  cost_limit_usd: 25.0
+
+grader:
+  enabled: false
+  rubric: ../prompts/grader-rubric.md
+
+analysis:
+  baseline: baseline
+  candidate: universal_v1
+  scorer: rigor_rules
+  bootstrap_samples: 5000
+  seed: 2026
+
+study:
+  phase: pilot
+  synthetic: false
+  notes: O scorer estrutural é uma proxy secundária; calibre o desfecho primário cegamente.
+
+output_root: ../runs
+randomize_condition_order: true
+randomization_seed: 2026

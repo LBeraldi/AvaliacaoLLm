@@ -1,0 +1,26 @@
+{
+  "title": "AvaliacaoLLM: avaliação mensurável e reproduzível de respostas de LLMs",
+  "upload_type": "software",
+  "description": "Pipeline multiprovedor para executar, cegar, normalizar e analisar avaliações pareadas de respostas de modelos de linguagem.",
+  "creators": [
+    {
+      "name": "Lustosa Sobrinho, Renato",
+      "affiliation": "PGAC/UEMS"
+    }
+  ],
+  "license": "MIT",
+  "language": "por",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21876589",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "large language models",
+    "LLM evaluation",
+    "reproducibility",
+    "prompt evaluation"
+  ]
+}
