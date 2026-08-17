@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 — 2026-08-17
+
+- Corrige a atribuição de autoria do software (pyproject.toml, CITATION.cff, .zenodo.json,
+  LICENSE, README): o autor é Lucas Beraldi, não o autor do Prompt Universal, que continua
+  citado separadamente onde a licença CC BY 4.0 dele exige.
+
 ## 0.1.1 — 2026-08-17
 
 - Sem mudanças de código; nova release para acionar o arquivamento automático no Zenodo
