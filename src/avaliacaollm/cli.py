@@ -179,7 +179,7 @@ def build_parser() -> argparse.ArgumentParser:
     analyze = subparsers.add_parser("analyze", help="Compara duas condições pareadas")
     analyze.add_argument("--results", required=True)
     analyze.add_argument("--baseline", default="baseline")
-    analyze.add_argument("--candidate", default="universal_v1")
+    analyze.add_argument("--candidate", default="verificacao")
     analyze.add_argument("--bootstrap-samples", type=int, default=5_000)
     analyze.add_argument("--seed", type=int, default=2026)
     analyze.add_argument("--json-output")
@@ -208,7 +208,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     blind.add_argument("--results", required=True)
     blind.add_argument("--baseline", default="baseline")
-    blind.add_argument("--candidate", default="universal_v1")
+    blind.add_argument("--candidate", default="verificacao")
     blind.add_argument(
         "--seed",
         type=int,

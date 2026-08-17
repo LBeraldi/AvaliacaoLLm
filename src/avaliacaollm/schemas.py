@@ -156,7 +156,7 @@ class AnalysisConfig(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     baseline: str = "baseline"
-    candidate: str = "universal_v1"
+    candidate: str = "verificacao"
     scorer: str = "rigor_rules"
     bootstrap_samples: int = Field(default=5_000, ge=100)
     seed: int = 2026

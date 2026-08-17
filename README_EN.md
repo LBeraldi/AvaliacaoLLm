@@ -191,7 +191,7 @@ To recompute the report without repeating calls:
 python -m uv run avalia-llm analyze `
   --results runs/<run_id>/results.jsonl `
   --baseline baseline `
-  --candidate universal_v1 `
+  --candidate verificacao `
   --json-output runs/<run_id>/summary-reproduced.json `
   --markdown-output runs/<run_id>/summary-reproduced.md
 ```

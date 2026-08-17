@@ -35,8 +35,8 @@ O estudo confirmatório mínimo contém:
 
 1. **Controle ativo (`baseline`)**: instrução curta e estável, sem as diretrizes específicas da
    intervenção.
-2. **Intervenção (`universal_v1`)**: conteúdo canônico de `PROMPT.md` da versão `v1.0.0`, sem
-   condensação ou paráfrase.
+2. **Intervenção (`verificacao`)**: prompt próprio (`prompts/verificacao-v1.md`), sem condensação
+   ou paráfrase, versionado e hasheado como qualquer outra condição.
 
 Podem ser pré-registradas condições adicionais:
 

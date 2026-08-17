@@ -27,9 +27,6 @@ from avaliacaollm.results import write_json, write_results
 from avaliacaollm.schemas import ExperimentConfig, ResultRecord
 from avaliacaollm.statistics import compare_conditions, render_markdown
 
-PROMPT_DOI = "10.5281/zenodo.21876589"
-CANONICAL_PROMPT_SHA256 = "9378b68ba2cf4b83cc4e92c41dffe7d3795171bc35c77a1b6b0f39cf008e97a8"
-
 
 def _utc_now() -> str:
     return datetime.now(UTC).isoformat()
@@ -129,7 +126,6 @@ def prepare_experiment(
                 "path": _manifest_path(prompt_path, project_root),
                 "sha256": prompt_hash,
                 "bytes": prompt_path.stat().st_size,
-                "canonical_zenodo_artifact": prompt_hash == CANONICAL_PROMPT_SHA256,
             }
         )
 
@@ -256,7 +252,6 @@ def _make_tasks(
                     "prompt_sha256": prompt["sha256"],
                     "dataset_sha256": preparation["dataset"]["sha256"],
                     "config_sha256": preparation["config_sha256"],
-                    "prompt_doi": PROMPT_DOI if prompt["canonical_zenodo_artifact"] else None,
                     "study_phase": config.study.phase,
                     "synthetic": config.study.synthetic,
                     "grader_calibration_reference": config.grader.calibration_reference,

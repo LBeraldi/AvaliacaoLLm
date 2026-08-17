@@ -23,7 +23,7 @@ def test_demo_config_prepares_and_supports_dry_run() -> None:
     assert len(preparation["dataset"]["sha256"]) == 64
     assert {entry["condition"] for entry in preparation["prompts"]} == {
         "baseline",
-        "universal_v1",
+        "verificacao",
     }
     assert all(len(entry["sha256"]) == 64 for entry in preparation["prompts"])
     assert preparation["estimated_calls"] == {
@@ -64,7 +64,7 @@ def test_run_experiment_completes_mock_matrix(tmp_path: Path) -> None:
     assert len(manifest["logs"]) == 2
     assert {entry["condition"] for entry in manifest["logs"]} == {
         "baseline",
-        "universal_v1",
+        "verificacao",
     }
     assert all(entry["status"] == "success" for entry in manifest["logs"])
     assert len(manifest["preparation"]["config_sha256"]) == 64
@@ -72,7 +72,7 @@ def test_run_experiment_completes_mock_matrix(tmp_path: Path) -> None:
     assert all(len(entry["sha256"]) == 64 for entry in manifest["preparation"]["prompts"])
 
     assert len(records) == 2
-    assert {record.condition for record in records} == {"baseline", "universal_v1"}
+    assert {record.condition for record in records} == {"baseline", "verificacao"}
     assert all(record.run_id == outcome["run_id"] for record in records)
     assert all(record.metadata["synthetic"] is True for record in records)
     assert all(record.status == "success" for record in records)
@@ -84,4 +84,4 @@ def test_run_experiment_completes_mock_matrix(tmp_path: Path) -> None:
     assert summary["interpretation"]["inference_allowed"] is False
     assert summary["paired_comparison"]["n_paired_cells"] == 1
     assert summary["conditions"]["baseline"]["n"] == 1
-    assert summary["conditions"]["universal_v1"]["n"] == 1
+    assert summary["conditions"]["verificacao"]["n"] == 1

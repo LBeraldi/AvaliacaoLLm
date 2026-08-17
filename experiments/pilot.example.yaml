@@ -1,13 +1,13 @@
 schema_version: 1
 experiment_id: pilot_multimodel
-title: Piloto multiprovedor do Prompt Universal v1.0.0
+title: Piloto multiprovedor do método de verificação v1
 dataset: ../data/development.jsonl
 
 conditions:
   - name: baseline
     prompt: ../prompts/baseline.md
-  - name: universal_v1
-    prompt: ../prompts/universal-v1.0.0.md
+  - name: verificacao
+    prompt: ../prompts/verificacao-v1.md
 
 # Substitua cada placeholder por um snapshot disponível na sua conta.
 # É válido manter apenas um modelo; para alegações multiprovedor, use famílias independentes.
@@ -35,7 +35,7 @@ grader:
 
 analysis:
   baseline: baseline
-  candidate: universal_v1
+  candidate: verificacao
   scorer: rigor_rules
   bootstrap_samples: 5000
   seed: 2026
