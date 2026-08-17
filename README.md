@@ -2,6 +2,8 @@
 
 *[Read in English](README_EN.md)*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21980030.svg)](https://doi.org/10.5281/zenodo.21980030)
+
 MVP funcional para medir, comparar e melhorar respostas de LLMs com um protocolo reproduzível,
 multiprovedor e aproveitável em pesquisa acadêmica.
 
@@ -250,6 +252,19 @@ Citação:
 
 O prompt permanece sob CC BY 4.0; o código do AvaliacaoLLM está sob MIT. Veja `NOTICE.md`,
 `LICENSES/` e `CITATION.cff`.
+
+### Como citar o AvaliacaoLLM
+
+```text
+DOI desta versão (v0.1.1): 10.5281/zenodo.21980031
+DOI conceitual (sempre a versão mais recente): 10.5281/zenodo.21980030
+```
+
+> Lustosa Sobrinho, R. (2026). *AvaliacaoLLM: avaliação mensurável e reproduzível de respostas de
+> LLMs* (Version v0.1.1) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.21980031>
+
+Cite o software e o Prompt Universal separadamente — são artefatos com DOIs distintos, e o DOI do
+prompt identifica apenas a intervenção, não o instrumento de medição.
 
 ## Verificação do código
 

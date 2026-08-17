@@ -8,6 +8,14 @@ authors:
   - family-names: "Lustosa Sobrinho"
     given-names: "Renato"
 license: MIT
+doi: "10.5281/zenodo.21980031"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21980031"
+    description: "DOI for this version (v0.1.1)"
+  - type: doi
+    value: "10.5281/zenodo.21980030"
+    description: "Concept DOI representing all versions"
 preferred-citation:
   type: software
   title: "AvaliacaoLLM: avaliação mensurável e reproduzível de respostas de LLMs"
@@ -16,6 +24,7 @@ preferred-citation:
   authors:
     - family-names: "Lustosa Sobrinho"
       given-names: "Renato"
+  doi: "10.5281/zenodo.21980031"
 references:
   - type: software
     title: "Universal Prompt for Rigor and Efficiency (Prompt Universal de Rigor e Eficiência)"
