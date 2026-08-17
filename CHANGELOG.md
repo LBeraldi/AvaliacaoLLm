@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-08-17
+
+- Sem mudanças de código; nova release para acionar o arquivamento automático no Zenodo
+  (o toggle de integração GitHub–Zenodo foi ativado após a release 0.1.0).
+
 ## 0.1.0 — 2026-08-13
 
 - MVP com matriz multiprovedor via Inspect AI.

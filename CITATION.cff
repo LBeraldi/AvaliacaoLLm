@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Se usar este software, cite este repositório e o Prompt Universal separadamente."
 title: "AvaliacaoLLM: avaliação mensurável e reproduzível de respostas de LLMs"
 type: software
-version: 0.1.0
-date-released: 2026-08-13
+version: 0.1.1
+date-released: 2026-08-17
 authors:
   - family-names: "Lustosa Sobrinho"
     given-names: "Renato"
@@ -11,7 +11,7 @@ license: MIT
 preferred-citation:
   type: software
   title: "AvaliacaoLLM: avaliação mensurável e reproduzível de respostas de LLMs"
-  version: 0.1.0
+  version: 0.1.1
   year: 2026
   authors:
     - family-names: "Lustosa Sobrinho"
