@@ -7,7 +7,7 @@ from avaliacaollm.dataset import load_cases, sha256_file
 
 def test_development_dataset_is_valid() -> None:
     cases = load_cases("data/development.jsonl")
-    assert len(cases) == 10
+    assert len(cases) == 19
     assert len({case.id for case in cases}) == len(cases)
     assert len(sha256_file("data/development.jsonl")) == 64
 

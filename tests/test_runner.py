@@ -18,7 +18,7 @@ def test_demo_config_prepares_and_supports_dry_run() -> None:
     assert config_path == DEMO_CONFIG.resolve()
     assert config.experiment_id == "demo_local"
     assert config.study.synthetic is True
-    assert preparation["dataset"]["cases"] == 10
+    assert preparation["dataset"]["cases"] == 19
     assert preparation["dataset"]["effective_cases"] == 3
     assert len(preparation["dataset"]["sha256"]) == 64
     assert {entry["condition"] for entry in preparation["prompts"]} == {
