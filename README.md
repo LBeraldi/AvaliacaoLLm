@@ -1,5 +1,7 @@
 # AvaliacaoLLM
 
+*[Read in English](README_EN.md)*
+
 MVP funcional para medir, comparar e melhorar respostas de LLMs com um protocolo reproduzível,
 multiprovedor e aproveitável em pesquisa acadêmica.
 
