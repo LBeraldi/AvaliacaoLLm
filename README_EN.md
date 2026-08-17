@@ -265,7 +265,7 @@ DOI for this version (v0.1.1): 10.5281/zenodo.21980031
 Concept DOI (always the latest version): 10.5281/zenodo.21980030
 ```
 
-> Lustosa Sobrinho, R. (2026). *AvaliacaoLLM: avaliação mensurável e reproduzível de respostas de
+> Beraldi, L. (2026). *AvaliacaoLLM: avaliação mensurável e reproduzível de respostas de
 > LLMs* (Version v0.1.1) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.21980031>
 
 Cite the software and the Universal Prompt separately — they are distinct artifacts with

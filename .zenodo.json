@@ -4,8 +4,7 @@
   "description": "Pipeline multiprovedor para executar, cegar, normalizar e analisar avaliações pareadas de respostas de modelos de linguagem.",
   "creators": [
     {
-      "name": "Lustosa Sobrinho, Renato",
-      "affiliation": "PGAC/UEMS"
+      "name": "Beraldi, Lucas"
     }
   ],
   "license": "MIT",

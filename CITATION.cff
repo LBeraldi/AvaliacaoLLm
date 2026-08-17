@@ -5,8 +5,8 @@ type: software
 version: 0.1.1
 date-released: 2026-08-17
 authors:
-  - family-names: "Lustosa Sobrinho"
-    given-names: "Renato"
+  - family-names: "Beraldi"
+    given-names: "Lucas"
 license: MIT
 doi: "10.5281/zenodo.21980031"
 identifiers:
@@ -22,8 +22,8 @@ preferred-citation:
   version: 0.1.1
   year: 2026
   authors:
-    - family-names: "Lustosa Sobrinho"
-      given-names: "Renato"
+    - family-names: "Beraldi"
+      given-names: "Lucas"
   doi: "10.5281/zenodo.21980031"
 references:
   - type: software
